@@ -1,0 +1,28 @@
+{
+  "name": "google-merchant-center-skills",
+  "displayName": "Google Merchant Center - Automations.app",
+  "version": "1.0.0",
+  "description": "Audit product feeds, diagnose disapprovals and missing free-listing visibility, and prioritize catalog, shipping and promotion fixes from Merchant Center exports or authorized read-only reports. Includes 9 instruction-only skills.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Google Merchant Center",
+    "Merchant API",
+    "shopping feeds",
+    "product data",
+    "product disapprovals",
+    "free listings",
+    "Google Shopping",
+    "GTIN",
+    "catalog audit",
+    "feed optimization",
+    "ecommerce",
+    "Automations.app"
+  ]
+}
